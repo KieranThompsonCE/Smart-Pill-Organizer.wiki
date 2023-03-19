@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1YLUmCdphtWbpM1U4rZ-sLh2mZtNp7NOq/view?usp=share_link)
+[Link to Google Slides Schedule](https://docs.google.com/spreadsheets/d/18zFvPgzj12uTU_d_zm7beHFYpQLCHPrWF-uYbk2Sq2A/edit?usp=sharing)
