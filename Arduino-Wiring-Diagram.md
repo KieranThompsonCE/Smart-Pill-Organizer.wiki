@@ -1,1 +1,1 @@
-[Pin Diagram](Media/PinDiagram.PNG)
+![Pin Diagram](Media/PinDiagram.PNG)
