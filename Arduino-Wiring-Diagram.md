@@ -1,1 +1,1 @@
-![Media/PinDiagram.PNG]
+![Pin Diagram](https://github.com/KieranThompsonCE/Smart-Pill-Organizer/blob/67c005c967dbae0c4d1ebc79bab3baed0abed477/Media/PinDiagram.PNG)
