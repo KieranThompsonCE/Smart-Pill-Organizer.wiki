@@ -7,7 +7,7 @@ The hardware consisted of:
 * Tiny RTC real time clock module
 * 1602 LCD display
 * 2 SN74HC595N shift registers
-* 16 key keypad
+* 20 key keypad
 * Piezoelectric buzzer
 * 14 LEDs
 
