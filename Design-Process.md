@@ -11,6 +11,11 @@ The hardware consisted of:
 * Piezoelectric buzzer
 * 14 LEDs
 
+## Pill Organizer
+![Pill Organizer](https://github.com/KieranThompsonCE/Smart-Pill-Organizer/blob/aa00d29a834bfbad52f7cf0ed541dbeeb9b46dc7/Media/pill-organizer.jpg)
+## Keypad
+![Keypad](https://github.com/KieranThompsonCE/Smart-Pill-Organizer/blob/aa00d29a834bfbad52f7cf0ed541dbeeb9b46dc7/Media/keypad.jpg)
+
 To include wireless functionality the team used an ESP8266 Wi-Fi development board to send a notification to a web server that then sends an SMS message to the user's phone. The development board was selected for prototyping, but could be reduced to use only the Wi-Fi module for a production version.
  
 A Real Time Clock Module (RTC) was used to keep more accurate time than using a loop inside the software. The Tiny RTC was selected for it's ease of use with Arduino, and it's included library. This module communicates over serial, and the library is used to compute the full date, time to the second, and 0 - 6 to represent day of the week. The library also takes into account the correct number of days in each month, including leap years. 
@@ -26,5 +31,6 @@ A piezoelectric buzzer was also used to play a simple melody whenever an alarm g
 # Software
 The prototype can store 14 alarms. This is a limit created by the team to match the number of compartments on the organizer, but this limit could be increased if desired.
 ## User Operation
-Using software, the team created a basic user interface to take input from the keypad to set alarm times. The values being entered are displayed on the LCD along with options for the user to select. The device displays the time when the user is not entering an alarm. During this state, if the user presses any keypad button, the alarm set menu is displayed. Here the user is asked to enter a number 1 - 14 corresponding to one of the 14 possible alarms. The user is then asked to set a day of the week that the alarm should trigger on. This is 0 - 6 for Sunday - Saturday, and abbreviations are shown to the user to help select the correct day. Then the user is asked to enter the time (hour:minute) in 24 hour. After this the alarm is set and the LCD returns to displaying the time.
+Using software, the team created a basic user interface to take input from the keypad to set alarm times. The values being entered are displayed on the LCD along with options for the user to select. The device displays the time when the user is not entering an alarm. During this state, if the user presses any keypad button, the alarm set menu is displayed. Here the user is asked to enter a number 1 - 14 corresponding to one of the 14 possible alarms. The user is then asked to set a day of the week that the alarm should trigger on. This is 0 - 6 for Sunday - Saturday, and abbreviations are shown to the user to help select the correct day. This is shown in the image below. Then the user is asked to enter the time (hour:minute) in 24 hour. After this the alarm is set and the LCD returns to displaying the time.
+![Day Select Menu](https://github.com/KieranThompsonCE/Smart-Pill-Organizer/blob/aa00d29a834bfbad52f7cf0ed541dbeeb9b46dc7/Media/day-select-screen.jpg)
 When an alarm goes off, a short melody will play and the LED of the compartment corresponding to the time of the alarm will light. The user does not set which compartment is for which alarm, as the organizer has the days and time of day printed on top of each compartment. For the prototype a "high" signal is sent to the Wi-Fi module that is programmed to access a web server that then sends an SMS message to the user. For the prototype the phone number is hardcoded into the Wi-Fi module, and the SMS contains a static message saying "Time for RX". The light in the compartment stays on until the user presses any button on the keypad. 
