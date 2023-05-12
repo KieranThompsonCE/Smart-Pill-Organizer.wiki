@@ -15,7 +15,7 @@ For getting your SHA1 fingerprint the Twilio website provides information for se
 [https://www.twilio.com/en-us](Twilio Website)
 [https://www.twilio.com/docs/sms/tutorials/how-to-send-sms-messages-esp8266-cpp](Using Twilio With the ESP8266)
 
-#Software Explanation
+# Software Explanation
 The ESP8266 will first print out any available wifi networks through the serial monitor for debugging reasons and to make sure that it can see the available wifi network you are trying to connect to. It connects to the wifi network based on the wifi information stored at the top of the program. 
 
 ![image](https://github.com/KieranThompsonCE/Smart-Pill-Organizer/assets/124391869/48c2c1b6-0ed1-4b56-a57c-2a777ada03ca)
